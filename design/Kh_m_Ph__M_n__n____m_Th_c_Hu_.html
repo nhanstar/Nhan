@@ -1,0 +1,549 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khám Phá Món Ăn — Ẩm Thực Huế</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3ca43d40a3278445===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'nau-dam': '#542A19',
+        'nau-dat': '#85502F',
+        'vang-kem': '#F5E6C8',
+        'trang-nga': '#FFF9EF',
+        'vang-dong': '#C99B59',
+        'accent': '#C99B59',
+        'success': '#3F6212',
+        'warning': '#A16207',
+        'error': '#BA1A1A',
+        'light-primary': '#542A19',
+        'light-on-primary': '#FFF9EF',
+        'light-primary-container': '#F5E6C8',
+        'light-on-primary-container': '#542A19',
+        'light-secondary': '#85502F',
+        'light-on-secondary': '#FFF9EF',
+        'light-secondary-container': '#F3DED7',
+        'light-on-secondary-container': '#542A19',
+        'light-tertiary': '#7C571C',
+        'light-on-tertiary': '#FFF9EF',
+        'light-background': '#FFF9EF',
+        'light-on-background': '#241711',
+        'light-surface': '#FFF9EF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF2E4',
+        'light-surface-container': '#F5E6C8',
+        'light-surface-container-high': '#EAD7B4',
+        'light-on-surface': '#241711',
+        'light-on-surface-variant': '#5C4338',
+        'light-outline': '#85502F',
+        'light-outline-variant': '#DFC9A6',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'title': ['"Proza Libre"', 'sans-serif'],
+        'body': ['"Proza Libre"', 'sans-serif'],
+        'label': ['"Proza Libre"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@600;700&amp;family=Proza+Libre:wght@400;500;600&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-trang-nga text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- HEADER DÙNG CHUNG -->
+  <header class="sticky top-0 z-40 bg-trang-nga border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+      <a href="../trang-chu/TrangChu.html" class="flex items-center gap-gutter-md shrink-0 group">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6uZd6FaZzVU4jZoFU7pzklgJQ6QHgk78AQ-oYIgV1KgILiNm-w4Z_KWDLvrgZ4hkU4Jq6XVtndCyN-4MCdpgD3cJmewzsZmQslMBVDcwSHXbAlP7e25NYDsB-IC6z4vH1QZpLhiTfNUKllD9loJHVnRMUw-rUjl5kgmrdmSMC_AlSzTn6xB08_tT1UJNylhaQL6goYsUnzY_ZD4bZgZQ5cOwclawn8Neltog3zFOCk6beKrZAV5pEPdEj" alt="Logo Ẩm Thực Huế" class="w-12 h-12 object-contain" data-stitch-original-src="3b3a15985a32ea43===../../uploads/bi-u-tr-ng-m-th-c-hu-c-i-n-bed9bb.png">
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-nau-dam group-hover:text-nau-dat transition-colors duration-state-change">Ẩm Thực Huế</span>
+      </a>
+
+      <nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="../trang-chu/TrangChu.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-nau-dat transition-colors duration-state-change">Trang chủ</a>
+        <a href="../kham-pha-mon-an/KhamPhaMonAn.html" aria-current="page" data-design-text-token="label-lg" class="font-label text-label-lg text-nau-dam border-b-2 border-vang-dong pb-1 hover:text-nau-dat transition-colors duration-state-change">Món ăn</a>
+        <a href="../chi-tiet-mon-an/ChiTietMonAn.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-nau-dat transition-colors duration-state-change">Chi tiết món ăn</a>
+        <a href="../van-hoa-am-thuc/VanHoaAmThucHue.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-nau-dat transition-colors duration-state-change">Văn hóa Huế</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-md">
+        <a href="../kham-pha-mon-an/KhamPhaMonAn.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-nau-dam text-trang-nga font-label text-label-lg hover:bg-nau-dat transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-vang-dong">
+          <span data-design-text-token="label-lg">Khám phá ngay</span>
+        </a>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Mở menu điều hướng" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant text-nau-dam hover:bg-nau-dat hover:text-trang-nga transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-light-outline-variant bg-trang-nga px-gutter-lg py-gutter-md">
+      <nav aria-label="Điều hướng di động" class="flex flex-col gap-gutter-md">
+        <a href="../trang-chu/TrangChu.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-nau-dat">Trang chủ</a>
+        <a href="../kham-pha-mon-an/KhamPhaMonAn.html" aria-current="page" data-design-text-token="label-lg" class="font-label text-label-lg text-nau-dam">Món ăn</a>
+        <a href="../chi-tiet-mon-an/ChiTietMonAn.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-nau-dat">Chi tiết món ăn</a>
+        <a href="../van-hoa-am-thuc/VanHoaAmThucHue.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-nau-dat">Văn hóa Huế</a>
+        <a href="../kham-pha-mon-an/KhamPhaMonAn.html" data-design-text-token="label-lg" class="inline-flex items-center justify-center px-gutter-lg py-2.5 rounded bg-nau-dam text-trang-nga font-label text-label-lg hover:bg-nau-dat">Khám phá ngay</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- 1. BANNER TIÊU ĐỀ -->
+    <section class="bg-vang-kem border-b border-light-outline-variant py-16">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-md items-start">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-nau-dat uppercase tracking-widest">Thực đơn di sản</span>
+        <h1 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-nau-dam text-balance">
+          Khám Phá Đặc Sản Xứ Huế
+        </h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+          Tuyển chọn những món ăn làm nên linh hồn ẩm thực cố đô, từ tô bún bò nồng nàn hương sả đến những thức bánh dân dã và chén chè cung đình thanh tao.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2. THANH TÌM KIẾM & BỘ LỌC DANH MỤC -->
+    <section class="py-gutter-xl bg-trang-nga border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-lg">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
+          <!-- COMPONENT: searchbar-standard -->
+          <form id="dish-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-center bg-light-surface-container-lowest border border-light-outline-variant rounded px-gutter-md py-2 w-full lg:max-w-md focus-within:border-nau-dam focus-within:ring-1 focus-within:ring-nau-dam">
+            <input id="dish-search-input" type="search" aria-label="Tìm kiếm món ăn Huế" placeholder="Tìm món ăn (Bún bò, Bánh bèo, Chè)..." class="w-full border-0 bg-transparent p-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+            <button type="submit" aria-label="Tìm kiếm" class="inline-flex items-center justify-center w-9 h-9 rounded bg-nau-dam text-trang-nga hover:bg-nau-dat transition-colors duration-state-change ml-gutter-sm shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+            </button>
+          </form>
+
+          <p id="dish-count" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Hiển thị <span class="font-label text-nau-dam tabular-nums">8</span> đặc sản Huế
+          </p>
+        </div>
+
+        <!-- Bộ lọc danh mục -->
+        <div id="category-filters" role="group" aria-label="Bộ lọc danh mục món ăn" class="flex flex-wrap items-center gap-gutter-sm">
+          <button type="button" data-filter="all" data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="filter-chip px-gutter-md py-2 rounded-full bg-nau-dam text-trang-nga font-label text-label-lg hover:bg-nau-dat transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Tất cả</span>
+          </button>
+          <button type="button" data-filter="mon-nuoc" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-nau-dam font-label text-label-lg hover:bg-nau-dat hover:text-trang-nga hover:border-nau-dat transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Món nước</span>
+          </button>
+          <button type="button" data-filter="mon-banh" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-nau-dam font-label text-label-lg hover:bg-nau-dat hover:text-trang-nga hover:border-nau-dat transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Món bánh</span>
+          </button>
+          <button type="button" data-filter="mon-chinh" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-nau-dam font-label text-label-lg hover:bg-nau-dat hover:text-trang-nga hover:border-nau-dat transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Món chính</span>
+          </button>
+          <button type="button" data-filter="mon-an-vat" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-nau-dam font-label text-label-lg hover:bg-nau-dat hover:text-trang-nga hover:border-nau-dat transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Món ăn vặt</span>
+          </button>
+          <button type="button" data-filter="che-trang-mieng" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-nau-dam font-label text-label-lg hover:bg-nau-dat hover:text-trang-nga hover:border-nau-dat transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Chè và tráng miệng</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. LƯỚI SẢN PHẨM 4 CỘT (8 MÓN ĂN) -->
+    <section class="py-section bg-light-surface-container-low">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+        <div id="dish-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+
+          <!-- 1. Bún bò Huế -->
+          <article data-category="mon-nuoc" data-name="Bún bò Huế" class="dish-card group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm hover:border-nau-dat transition-colors duration-state-change flex flex-col h-full">
+            <a href="../chi-tiet-mon-an/ChiTietMonAn.html" class="aspect-[4/3] overflow-hidden bg-vang-kem block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC82MqAQvOg0B--SRDQoMsLS41N6MPp0B4IV47fwQzoNHcRLS26n6kIQM0NeZdRXZgYaNG_wC08OnYfznvZsaNede7m3b9GNPpQgpXIkT7k02kDisCoOxu6h79I6jLkgkO5bdm490rzi-pHIjM-bGesZbbdEHSBm90MMEfGRohxrajvbSAzb6vtn89jtFi04XMDnoKT1olZvhCvSbbVqms8fk67vX4eQ3UUcTIAaQN7m87E8qcDQAR3Ow" alt="Bún bò Huế" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="7aa4939d93487315===../../images/dish_bun_bo_hue.jpg">
+            </a>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-sm">
+                <header>
+                  <p data-design-text-token="label-md" class="font-label text-label-md text-nau-dat">Món nước</p>
+                  <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-nau-dam">Bún bò Huế</h2>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Nước dùng xương bò hầm sả thơm lừng, điểm xuyết mắm ruốc Huế và chả cua đậm vị.
+                </p>
+              </div>
+              <footer>
+                <a href="../chi-tiet-mon-an/ChiTietMonAn.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded border border-nau-dam text-nau-dam font-label text-label-lg hover:bg-nau-dat hover:text-trang-nga hover:border-nau-dat transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Xem chi tiết</span>
+                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- 2. Cơm hến -->
+          <article data-category="mon-chinh" data-name="Cơm hến" class="dish-card group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm hover:border-nau-dat transition-colors duration-state-change flex flex-col h-full">
+            <a href="../chi-tiet-mon-an/ChiTietMonAn.html" class="aspect-[4/3] overflow-hidden bg-vang-kem block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCVS9y9J2bcnv_eQMGR7phunI-L5xB7tzhHJAE6QquNSvhSBPsClChoajkWQyahRE-x63gFYq41SzTidZrbMx8oUzB4u8S_bg138KkvuXwz999jv6VcECUA1ZOz_vJG09kFmNlWLVpE3rfvKzPNy6jHxm33LyuH5GDGnvBQLIDVyfqH8GcZ5FK-hftisiqi0H0XcgQf7H-N5e0DzQzr-FErOaeVKQpBvfWz-ZINFVc0xgOM2LoS-A" alt="Cơm hến" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="bfa7049b0d5963d9===../../images/dish_com_hen.jpg">
+            </a>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-sm">
+                <header>
+                  <p data-design-text-token="label-md" class="font-label text-label-md text-nau-dat">Món chính</p>
+                  <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-nau-dam">Cơm hến</h2>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Cơm nguội trộn hến xào Cồn Hến, tóp mỡ giòn, đậu phộng rang và nước luộc hến ngọt thanh.
+                </p>
+              </div>
+              <footer>
+                <a href="../chi-tiet-mon-an/ChiTietMonAn.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded border border-nau-dam text-nau-dam font-label text-label-lg hover:bg-nau-dat hover:text-trang-nga hover:border-nau-dat transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Xem chi tiết</span>
+                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- 3. Bánh bèo -->
+          <article data-category="mon-banh" data-name="Bánh bèo" class="dish-card group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm hover:border-nau-dat transition-colors duration-state-change flex flex-col h-full">
+            <a href="../chi-tiet-mon-an/ChiTietMonAn.html" class="aspect-[4/3] overflow-hidden bg-vang-kem block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDuzHTr0VLbWj-U5IqF7h7dUoWpQDFSrhNJGVYkcohZwN_5JYMYczxQ6yVYDMJIIeGCeiTXKsk86SFR51pUwmj2WgI1mSX5t27HBEO-5jRdgi6KEKZ9kDc3dnbYTR0QGyC5ePTxCQMizvDJT1521zi9qxv7fSxB5Z-ZgffL5dqETNEi36hGHy29BVozNY8Nz_jYQfQWFGLfKQAg6oi2SiIw2F3WEz2zNFtd5hH6SErjXu_k-HSHxBvX" alt="Bánh bèo" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="2ae6ab35e2b1888e===../../images/dish_banh_beo.jpg">
+            </a>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-sm">
+                <header>
+                  <p data-design-text-token="label-md" class="font-label text-label-md text-nau-dat">Món bánh</p>
+                  <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-nau-dam">Bánh bèo</h2>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Chén bánh gạo trắng ngần phủ tôm chấy, tóp mỡ giòn và chan nước mắm ngọt cay dịu.
+                </p>
+              </div>
+              <footer>
+                <a href="../chi-tiet-mon-an/ChiTietMonAn.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded border border-nau-dam text-nau-dam font-label text-label-lg hover:bg-nau-dat hover:text-trang-nga hover:border-nau-dat transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Xem chi tiết</span>
+                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- 4. Bánh nậm -->
+          <article data-category="mon-banh" data-name="Bánh nậm" class="dish-card group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm hover:border-nau-dat transition-colors duration-state-change flex flex-col h-full">
+            <a href="../chi-tiet-mon-an/ChiTietMonAn.html" class="aspect-[4/3] overflow-hidden bg-vang-kem block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCg9ScnQsAknvITSnW16ilkWl5THnMEVXZycwXQI1LfHnGQCf3QxJFRg0TgRh_vzYSGwQ7ctFPrVCbKZh2EZbRSP6-6TvVV570GOjgQElmMz3MqtAOfkSp1s-pmCIrBkx2kBVRMkov2DrTO140EyBFwTJ4Fc4IijdlhugxBdvu0k7Aa8DNq2fhWHZnRcckmVoQ9IiijID1CYhfkI8xcpFOawbwJTOFzD6vjY-YzMMtPWlqSgRzvW3Im" alt="Bánh nậm" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="4495f57733d1fced===../../images/dish_banh_nam.jpg">
+            </a>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-sm">
+                <header>
+                  <p data-design-text-token="label-md" class="font-label text-label-md text-nau-dat">Món bánh</p>
+                  <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-nau-dam">Bánh nậm</h2>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Bánh bột gạo dẻo mịn gói trong lá dong xanh, nhân tôm thịt băm nhuyễn thơm hương đồng nội.
+                </p>
+              </div>
+              <footer>
+                <a href="../chi-tiet-mon-an/ChiTietMonAn.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded border border-nau-dam text-nau-dam font-label text-label-lg hover:bg-nau-dat hover:text-trang-nga hover:border-nau-dat transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Xem chi tiết</span>
+                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- 5. Bánh lọc -->
+          <article data-category="mon-banh" data-name="Bánh lọc" class="dish-card group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm hover:border-nau-dat transition-colors duration-state-change flex flex-col h-full">
+            <a href="../chi-tiet-mon-an/ChiTietMonAn.html" class="aspect-[4/3] overflow-hidden bg-vang-kem block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBFB3kApCt1WgvopiO7DoPn_oPYQ5THTuQmtyOHQBYEErnqIL74jzOfdp67tg9zMT9YuBUSwrZytwItsOKaEkrsWjxhDPUCssLCtW3cff0eTYNx9N7I7UO5viO64uc9QI6i7NZ2iTEixYTF5E0oT_-RXiaKoLfpzIp7BYwDS2D-KFWfpUpzOnXGn9Rcq5EI_v1aP_73fgsfdI-P138k1o3yApfnou-jSTRAOdAZRJL9jyB1WRil59MG" alt="Bánh lọc" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="84d791ba4db0c8bd===../../images/dish_banh_loc.jpg">
+            </a>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-sm">
+                <header>
+                  <p data-design-text-token="label-md" class="font-label text-label-md text-nau-dat">Món bánh</p>
+                  <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-nau-dam">Bánh lọc</h2>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Lớp vỏ bột năng trong veo dai sần sật, ôm trọn con tôm rim mặn ngọt và thịt ba chỉ béo ngậy.
+                </p>
+              </div>
+              <footer>
+                <a href="../chi-tiet-mon-an/ChiTietMonAn.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded border border-nau-dam text-nau-dam font-label text-label-lg hover:bg-nau-dat hover:text-trang-nga hover:border-nau-dat transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Xem chi tiết</span>
+                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- 6. Bánh khoái -->
+          <article data-category="mon-banh" data-name="Bánh khoái" class="dish-card group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm hover:border-nau-dat transition-colors duration-state-change flex flex-col h-full">
+            <a href="../chi-tiet-mon-an/ChiTietMonAn.html" class="aspect-[4/3] overflow-hidden bg-vang-kem block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBaA2Gh_kb1Y9l3IU0Swb2Hyubv2fQ0xyRotlVzu2SFYmUkwVjt2az6qTgbvUCBVpibZ0sgK4VddzWIiROHJBWnqgRt7Q9as4562LlTiLDrhZOrJoEda8Hj_jNQc8V7LkQ-Z_xjx_gjQQ_UIfazRrtsK9WccG2bPbQjPZ48CFs_fSRN5jLUdad9YGqO3yP2BQVyAcjmnhzwrZBxPygvGHBj-DZQsQ8NAmXkjKzkCf5Yikez62otIiMSaNQ" alt="Bánh khoái" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="5fa65a507a0684c2===../../images/dish_banh_khoai.jpg">
+            </a>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-sm">
+                <header>
+                  <p data-design-text-token="label-md" class="font-label text-label-md text-nau-dat">Món bánh</p>
+                  <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-nau-dam">Bánh khoái</h2>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Bánh đúc khuôn chiên giòn vàng ươm, nhân tôm thịt, ăn kèm rau sống, vả non và nước lèo đặc trưng.
+                </p>
+              </div>
+              <footer>
+                <a href="../chi-tiet-mon-an/ChiTietMonAn.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded border border-nau-dam text-nau-dam font-label text-label-lg hover:bg-nau-dat hover:text-trang-nga hover:border-nau-dat transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Xem chi tiết</span>
+                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- 7. Nem lụi -->
+          <article data-category="mon-an-vat" data-name="Nem lụi" class="dish-card group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm hover:border-nau-dat transition-colors duration-state-change flex flex-col h-full">
+            <a href="../chi-tiet-mon-an/ChiTietMonAn.html" class="aspect-[4/3] overflow-hidden bg-vang-kem block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD1G98w7WVQGwRo_OE1oOGz5JFE3WEj5WAEeTLE3CGRwja8EZuHL8_0xWGj52Rv5aK8O0qu6GYun3e6ju8YGBy7Aw9Ip8tlDgWab-huL-vlJ3y8O25tEFTBY0qHWBe9mglgHp0OOt_RbcIsxjcCyxoqFB4X5rwL_X7unIEDDn4OAs3CI6hFtKY-b99Vk3kRWHkYgyqn6OHNZT38mQEkfVqdSNT50ZkY_Rc0HTkE4jJeJYP4PsJYaw" alt="Nem lụi Huế" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="943a4e343f0b71f2===../../images/dish_nem_lui.jpg">
+            </a>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-sm">
+                <header>
+                  <p data-design-text-token="label-md" class="font-label text-label-md text-nau-dat">Món ăn vặt</p>
+                  <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-nau-dam">Nem lụi</h2>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Thịt heo quết nhuyễn bọc quanh cây sả nướng than hồng thơm nức, cuốn bánh tráng và chấm nước lèo.
+                </p>
+              </div>
+              <footer>
+                <a href="../chi-tiet-mon-an/ChiTietMonAn.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded border border-nau-dam text-nau-dam font-label text-label-lg hover:bg-nau-dat hover:text-trang-nga hover:border-nau-dat transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Xem chi tiết</span>
+                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- 8. Chè Huế -->
+          <article data-category="che-trang-mieng" data-name="Chè Huế" class="dish-card group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm hover:border-nau-dat transition-colors duration-state-change flex flex-col h-full">
+            <a href="../chi-tiet-mon-an/ChiTietMonAn.html" class="aspect-[4/3] overflow-hidden bg-vang-kem block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHRo6D7iBYhzAHM5TCJJmHY5aKKS9V6mNvQ7UU105tV5ZzheZDsjgkcWQVDF29WE0HPVWHLTlIJ362uyOPkuSLKY30X3bLUrHsYo65NYWy9bvN-DkKnb5u4nLESrqv76wdudSd27IGkUcVjfMPo_0dR_WjZfvz4XnhrDBPHANVw5XSknrnXdg3bSphyMGXZ-7ROHBVVu-ZlecpXN0b9pRgNaaK52eHg5iQw7DVv5-VVstjfwyw" alt="Chè Huế" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="f951aaf364b6f319===../../images/dish_che_hue.jpg">
+            </a>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-sm">
+                <header>
+                  <p data-design-text-token="label-md" class="font-label text-label-md text-nau-dat">Chè và tráng miệng</p>
+                  <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-nau-dam">Chè Huế</h2>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Từ chè hạt sen nhãn nhục thanh tao đến chè bột lọc heo quay độc đáo, ngọt dịu hương cố đô.
+                </p>
+              </div>
+              <footer>
+                <a href="../chi-tiet-mon-an/ChiTietMonAn.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded border border-nau-dam text-nau-dam font-label text-label-lg hover:bg-nau-dat hover:text-trang-nga hover:border-nau-dat transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Xem chi tiết</span>
+                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Trạng thái không tìm thấy món -->
+        <div id="empty-state" class="hidden py-12 text-center bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl">
+          <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-nau-dam mb-2">Không tìm thấy món ăn phù hợp</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Hãy thử từ khóa khác hoặc chọn danh mục &#34;Tất cả&#34; để xem toàn bộ đặc sản Huế.</p>
+        </div>
+
+        <!-- 4. PHÂN TRANG -->
+        <nav aria-label="Phân trang danh sách món ăn" class="flex items-center justify-center gap-gutter-sm pt-gutter-md">
+          <button type="button" aria-label="Trang trước" class="inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-nau-dam hover:bg-nau-dat hover:text-trang-nga hover:border-nau-dat transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+          </button>
+          <button type="button" aria-current="page" class="inline-flex items-center justify-center w-10 h-10 rounded bg-nau-dam text-trang-nga font-mono text-mono-md tabular-nums">1</button>
+          <button type="button" class="inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-nau-dam font-mono text-mono-md tabular-nums hover:bg-nau-dat hover:text-trang-nga hover:border-nau-dat transition-colors duration-state-change">2</button>
+          <button type="button" class="inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-nau-dam font-mono text-mono-md tabular-nums hover:bg-nau-dat hover:text-trang-nga hover:border-nau-dat transition-colors duration-state-change">3</button>
+          <button type="button" aria-label="Trang sau" class="inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-nau-dam hover:bg-nau-dat hover:text-trang-nga hover:border-nau-dat transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+          </button>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER DÙNG CHUNG -->
+  <footer class="bg-nau-dam text-trang-nga border-t border-vang-dong">
+    <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-section">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-vang-dong/30">
+        <div class="md:col-span-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6uZd6FaZzVU4jZoFU7pzklgJQ6QHgk78AQ-oYIgV1KgILiNm-w4Z_KWDLvrgZ4hkU4Jq6XVtndCyN-4MCdpgD3cJmewzsZmQslMBVDcwSHXbAlP7e25NYDsB-IC6z4vH1QZpLhiTfNUKllD9loJHVnRMUw-rUjl5kgmrdmSMC_AlSzTn6xB08_tT1UJNylhaQL6goYsUnzY_ZD4bZgZQ5cOwclawn8Neltog3zFOCk6beKrZAV5pEPdEj" alt="Logo Ẩm Thực Huế" class="w-14 h-14 object-contain bg-trang-nga rounded-full p-1" data-stitch-original-src="3b3a15985a32ea43===../../uploads/bi-u-tr-ng-m-th-c-hu-c-i-n-bed9bb.png">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-vang-kem">Ẩm Thực Huế</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-vang-kem/90 max-w-prose text-pretty">
+            Chuyên trang giới thiệu, bảo tồn và quảng bá tinh hoa ẩm thực truyền thống cùng văn hóa cố đô Huế đến bạn bè trong nước và quốc tế.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-md">
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-vang-dong">Khám phá</h3>
+          <ul class="flex flex-col gap-gutter-sm">
+            <li><a href="../trang-chu/TrangChu.html" data-design-text-token="body-md" class="font-body text-body-md text-vang-kem hover:text-vang-dong transition-colors duration-state-change">Trang chủ</a></li>
+            <li><a href="../kham-pha-mon-an/KhamPhaMonAn.html" data-design-text-token="body-md" class="font-body text-body-md text-vang-kem hover:text-vang-dong transition-colors duration-state-change">Món ăn</a></li>
+            <li><a href="../chi-tiet-mon-an/ChiTietMonAn.html" data-design-text-token="body-md" class="font-body text-body-md text-vang-kem hover:text-vang-dong transition-colors duration-state-change">Chi tiết món ăn</a></li>
+            <li><a href="../van-hoa-am-thuc/VanHoaAmThucHue.html" data-design-text-token="body-md" class="font-body text-body-md text-vang-kem hover:text-vang-dong transition-colors duration-state-change">Văn hóa Huế</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-gutter-md">
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-vang-dong">Thông tin liên hệ</h3>
+          <ul class="flex flex-col gap-gutter-sm">
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-vang-dong mt-0.5" aria-hidden="true">location_on</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-vang-kem">23 Lê Lợi, Thành phố Huế, Thừa Thiên Huế</span>
+            </li>
+            <li class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-vang-dong" aria-hidden="true">mail</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-vang-kem">lienhe@amthuchue.vn</span>
+            </li>
+            <li class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-vang-dong" aria-hidden="true">call</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-vang-kem tabular-nums">(0234) 382 6868</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <p data-design-text-token="body-md" class="font-body text-body-md text-vang-kem/80">© 2026 Ẩm Thực Huế. Bảo lưu mọi quyền.</p>
+        <p data-design-text-token="label-md" class="font-label text-label-md text-vang-dong">Tinh hoa ẩm thực cố đô</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-btn');
+      var menu = document.getElementById('mobile-menu');
+      if (btn && menu) {
+        btn.addEventListener('click', function () {
+          var isHidden = menu.classList.contains('hidden');
+          menu.classList.toggle('hidden');
+          btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+      }
+
+      var activeCategory = 'all';
+      var searchInput = document.getElementById('dish-search-input');
+      var searchForm = document.getElementById('dish-search-form');
+      var chips = document.querySelectorAll('.filter-chip');
+      var cards = document.querySelectorAll('.dish-card');
+      var countEl = document.getElementById('dish-count');
+      var emptyEl = document.getElementById('empty-state');
+
+      function applyFilters() {
+        var query = (searchInput ? searchInput.value : '').trim().toLowerCase();
+        var visibleCount = 0;
+
+        cards.forEach(function (card) {
+          var cat = card.getAttribute('data-category');
+          var name = (card.getAttribute('data-name') || '').toLowerCase();
+          var matchesCat = activeCategory === 'all' || cat === activeCategory;
+          var matchesQuery = !query || name.indexOf(query) !== -1;
+
+          if (matchesCat && matchesQuery) {
+            card.classList.remove('hidden');
+            visibleCount++;
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+
+        if (countEl) {
+          countEl.innerHTML = 'Hiển thị <span class="font-label text-nau-dam tabular-nums">' + visibleCount + '</span> đặc sản Huế';
+        }
+        if (emptyEl) {
+          if (visibleCount === 0) emptyEl.classList.remove('hidden');
+          else emptyEl.classList.add('hidden');
+        }
+      }
+
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          activeCategory = chip.getAttribute('data-filter');
+          chips.forEach(function (c) {
+            var isSelected = c === chip;
+            c.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+            if (isSelected) {
+              c.className = 'filter-chip px-gutter-md py-2 rounded-full bg-nau-dam text-trang-nga font-label text-label-lg hover:bg-nau-dat transition-colors duration-state-change';
+            } else {
+              c.className = 'filter-chip px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-nau-dam font-label text-label-lg hover:bg-nau-dat hover:text-trang-nga hover:border-nau-dat transition-colors duration-state-change';
+            }
+          });
+          applyFilters();
+        });
+      });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', applyFilters);
+      }
+      if (searchForm) {
+        searchForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          applyFilters();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
